@@ -1,0 +1,31 @@
+# Environment & secrets
+.env
+
+# Temporary files
+temp_answer.wav
+gemini_reply.wav
+test_sentence.wav
+
+# Cached videos
+results/
+SadTalker/results/
+
+# Donor data (may contain PII)
+donor_data/
+donor_data.db
+donors_export.csv
+
+# Python
+__pycache__/
+*.pyc
+.conda/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# SadTalker model weights
+SadTalker/checkpoints/
+SadTalker/gfpgan/

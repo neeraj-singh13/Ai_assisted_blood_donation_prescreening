@@ -1,0 +1,318 @@
+{
+  "donor_questions": [
+    {
+      "category": "Basic Information",
+      "category_hi": "बुनियादी जानकारी",
+      "questions": [
+        {"id": "name", "question_en": "What is your full name?", "question_hi": "आपका पूरा नाम क्या है?", "type": "text"},
+        {"id": "age", "question_en": "What is your age?", "question_hi": "आपकी आयु क्या है?", "type": "number"},
+        {"id": "gender", "question_en": "What is your gender?", "question_hi": "आपका लिंग क्या है? (पुरुष / महिला)", "type": "choice", "options": ["Male", "Female", "Other"]},
+        {"id": "guardian_name", "question_en": "What is your father's or husband's name?", "question_hi": "आपके पिता या पति का नाम क्या है?", "type": "text"},
+        {"id": "dob", "question_en": "What is your date of birth?", "question_hi": "आपकी जन्मतिथि क्या है?", "type": "date"},
+        {"id": "occupation", "question_en": "What is your occupation?", "question_hi": "आपका व्यवसाय क्या है?", "type": "text"},
+        {"id": "address", "question_en": "What is your address?", "question_hi": "आपका पता क्या है?", "type": "text"},
+        {"id": "contact_no", "question_en": "What is your mobile number?", "question_hi": "आपका मोबाइल नंबर क्या है?", "type": "tel"},
+        {"id": "email", "question_en": "What is your email address?", "question_hi": "आपका ई-मेल पता क्या है?", "type": "email"}
+      ]
+    },
+    {
+      "category": "Previous Donation History",
+      "category_hi": "पूर्व रक्तदान का इतिहास",
+      "questions": [
+        {
+          "id": "donated_previously",
+          "question_en": "Have you donated blood previously?",
+          "question_hi": "क्या आपने इससे पहले भी रक्तदान किया है?",
+          "type": "boolean",
+          "follow_up": [
+            {"id": "donation_count", "question_en": "If yes, on how many occasions?", "question_hi": "यदि हाँ तो कितनी बार?", "type": "number"},
+            {"id": "last_donation_date", "question_en": "When did you last donate blood?", "question_hi": "अंतिम बार रक्तदान कब किया था?", "type": "text"}
+          ]
+        },
+        {
+          "id": "previous_discomfort",
+          "question_en": "Did you have any discomfort during or after your previous donation?",
+          "question_hi": "क्या आपको कभी रक्त देते समय अथवा उसके बाद किसी प्रकार की कोई असुविधा हुई थी?",
+          "type": "boolean",
+          "follow_up": [
+            {"id": "discomfort_details", "question_en": "If yes, what was the discomfort?", "question_hi": "यदि हाँ, तो असुविधा क्या थी?", "type": "text"}
+          ]
+        },
+        {
+          "id": "advised_not_to_donate",
+          "question_en": "Have you ever been advised not to donate blood?",
+          "question_hi": "क्या आपको कभी रक्तदान न करने की सलाह दी गई है?",
+          "type": "boolean"
+        },
+        {
+          "id": "blood_group",
+          "question_en": "Do you know your blood group?",
+          "question_hi": "आपका रक्त समूह क्या है?",
+          "type": "text"
+        },
+        {
+          "id": "last_meal_time",
+          "question_en": "When did you have your last meal?",
+          "question_hi": "आपने आखिरी बार भोजन कब किया था?",
+          "type": "time"
+        }
+      ]
+    },
+    {
+      "category": "Current Health Status (Immediate Eligibility)",
+      "category_hi": "वर्तमान स्वास्थ्य स्थिति",
+      "questions": [
+        {
+          "q_no": "01",
+          "question_en": "Do you feel well today?",
+          "question_hi": "क्या आज आप स्वस्थ अनुभव कर रहे हैं?",
+          "type": "boolean"
+        },
+        {
+          "q_no": "02",
+          "question_en": "Have you eaten something in the last 4 hours?",
+          "question_hi": "क्या आपने पिछले 4 घंटे में कुछ खाया है?",
+          "type": "boolean"
+        },
+        {
+          "q_no": "03",
+          "question_en": "Did you sleep well last night?",
+          "question_hi": "क्या आप पिछली रात भली भांति सोये थे?",
+          "type": "boolean"
+        },
+        {
+          "q_no": "04",
+          "question_en": "Do you have any reason to believe that you may be infected with Hepatitis, Malaria, HIV/AIDS, or venereal diseases?",
+          "question_hi": "क्या आपके पास यह मानने का कोई कारण है कि आप हेपेटाइटिस, मलेरिया, एचआईवी/एड्स या गुप्त रोगों से संक्रमित हो सकते हैं?",
+          "type": "boolean"
+        },
+        {
+          "q_no": "05",
+          "question_en": "After donating blood, do you have to engage in heavy work, drive heavy vehicles, or work at heights today?",
+          "question_hi": "रक्तदान करने के बाद क्या आज आपको भारी काम, भारी वाहन चलाना या ऊंचाई पर काम करना है?",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "category": "Recent Symptoms & Exposures",
+      "category_hi": "हालिया लक्षण एवं अनुभव",
+      "questions": [
+        {
+          "q_no": "06",
+          "question_en": "Did you have any of the following in the last 6 months?",
+          "question_hi": "क्या आपने पिछले 6 महीनों में निम्न में से कुछ अनुभव किया है?",
+          "type": "multi_choice",
+          "options": [
+            {"en": "Unexplained weight loss", "hi": "अस्पष्ट रूप से वजन का लगातार घटना"},
+            {"en": "Continuous low-grade fever", "hi": "निम्न-श्रेणी का बुखार"},
+            {"en": "Dental procedure", "hi": "दांतों का इलाज"},
+            {"en": "Persistent cough", "hi": "लगातार खांसी"},
+            {"en": "Swollen glands", "hi": "ग्रंथियों में सूजन"}
+          ]
+        },
+        {
+          "q_no": "07",
+          "question_en": "Did you have any of the following in the last 12 months?",
+          "question_hi": "क्या पिछले 12 महीनों में आपके साथ निम्न में से कुछ हुआ या करवाया है?",
+          "type": "multi_choice",
+          "options": [
+            {"en": "Tattooing", "hi": "गोदना / टैटू बनवाना"},
+            {"en": "Animal bite or rabies vaccine (last 1 year)", "hi": "पशु के काटने / रेबीज वैक्सीन (पिछले 1 वर्ष)"},
+            {"en": "Piercing of ear, nose, or navel", "hi": "कान, नाक या नाभि छिदवाना"},
+            {"en": "Accidental needle stick injury", "hi": "दुर्घटनावश सुई चुभने की चोट"}
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Medical Conditions & Disease History",
+      "category_hi": "बीमारियों का इतिहास",
+      "questions": [
+        {
+          "q_no": "08(a)",
+          "question_en": "Do you suffer from or have you ever suffered from any of these conditions? (Permanent Deferral)",
+          "question_hi": "क्या आप इनमें से किसी भी बीमारी से पीड़ित हैं या कभी रहे हैं? (स्थायी स्थगन)",
+          "type": "multi_choice",
+          "options": [
+            {"en": "Heart disease", "hi": "हृदय रोग"},
+            {"en": "Epilepsy / Seizures", "hi": "मिर्गी / दौरे आना"},
+            {"en": "Kidney disease", "hi": "गुर्दे की बीमारी"},
+            {"en": "Cancer / Malignant disease", "hi": "कैंसर"},
+            {"en": "Diabetes (on insulin)", "hi": "मधुमेह (इंसुलिन पर)"},
+            {"en": "Swelling of feet", "hi": "पैरों में सूजन"},
+            {"en": "Unknown Hepatitis", "hi": "अज्ञात हेपेटाइटिस"},
+            {"en": "Polycythaemia", "hi": "पॉलीसाइथीमिया"},
+            {"en": "Hepatitis B or C", "hi": "हेपेटाइटिस बी / सी"},
+            {"en": "Severe allergies", "hi": "गंभीर एलर्जी"},
+            {"en": "Asthma", "hi": "दमा"},
+            {"en": "Leprosy", "hi": "कुष्ठरोग"},
+            {"en": "Hemoglobinopathies", "hi": "हीमोग्लोबिन की बीमारी"},
+            {"en": "Recurrent fainting spells", "hi": "बार-बार बेहोश होना"},
+            {"en": "Autoimmune disorders", "hi": "ऑटोइम्यून विकार"},
+            {"en": "Abnormal bleeding tendency", "hi": "असामान्य रक्तस्राव की प्रवृत्ति"},
+            {"en": "Sexually transmitted diseases", "hi": "यौन संचारित रोग"}
+          ]
+        },
+        {
+          "q_no": "08(b)",
+          "question_en": "Do you suffer from or have you recently suffered from any of these conditions? (Temporary Deferral)",
+          "question_hi": "क्या आप इनमें से किसी बीमारी से पीड़ित हैं या हाल ही में रहे हैं? (अस्थायी स्थगन)",
+          "type": "multi_choice",
+          "options": [
+            {"en": "Cold / Flu (symptomatic)", "hi": "सर्दी / फ्लू (लक्षणयुक्त)"},
+            {"en": "Chronic sinusitis", "hi": "साइनोसाइटिस"},
+            {"en": "Malaria (in last 3 months)", "hi": "मलेरिया (पिछले 3 महीनों में)"},
+            {"en": "Osteomyelitis (in last 2 years)", "hi": "हड्डी की बीमारी (पिछले 2 वर्षों में)"},
+            {"en": "Measles (in last 2 weeks)", "hi": "खसरा (पिछले 2 सप्ताह में)"},
+            {"en": "Tuberculosis (in last 2 years)", "hi": "टीबी / क्षय रोग (पिछले 2 वर्षों में)"},
+            {"en": "Anxiety and mood disorders", "hi": "चिंता और मनोदशा विकार"},
+            {"en": "Diarrhea (in last 2 weeks)", "hi": "दस्त (पिछले 2 सप्ताह में)"},
+            {"en": "Mumps (in last 2 weeks)", "hi": "कण्ठमाला रोग (पिछले 2 सप्ताह में)"},
+            {"en": "Chicken pox (in last 2 weeks)", "hi": "चेचक (पिछले 2 सप्ताह में)"},
+            {"en": "Dengue (in last 6 months)", "hi": "डेंगू (पिछले 6 माह में)"},
+            {"en": "Chikungunya (in last 6 months)", "hi": "चिकनगुनिया (पिछले 6 माह में)"}
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Family History, Surgery & Transfusions",
+      "category_hi": "पारिवारिक इतिहास एवं शल्यकर्म",
+      "questions": [
+        {
+          "q_no": "09",
+          "question_en": "Does anyone in your family suffer from any of the following?",
+          "question_hi": "क्या आपके परिवार में किसी को निम्न में से कोई बीमारी है?",
+          "type": "multi_choice",
+          "options": [
+            {"en": "Hepatitis B or C", "hi": "हेपेटाइटिस बी / सी"},
+            {"en": "Bleeding disorder", "hi": "खून बहने की बीमारी"},
+            {"en": "Tattoo or body piercing", "hi": "टैटू / शरीर भेदी"},
+            {"en": "HIV / Sexually transmitted diseases", "hi": "एचआईवी / यौन संचारित रोग"}
+          ]
+        },
+        {
+          "q_no": "10",
+          "question_en": "Do you have any history of surgery or blood transfusion in the past 12 months?",
+          "question_hi": "क्या पिछले 12 महीनों में आपका कोई ऑपरेशन हुआ है या आपको खून चढ़ाया गया है?",
+          "type": "multi_choice",
+          "options": [
+            {"en": "Major surgery", "hi": "बड़ा ऑपरेशन"},
+            {"en": "Minor surgery", "hi": "छोटा ऑपरेशन"},
+            {"en": "Blood transfusion", "hi": "खून चढ़ाना"}
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Medications & Vaccines",
+      "category_hi": "दवाइयाँ एवं टीके",
+      "questions": [
+        {
+          "q_no": "11",
+          "question_en": "Are you taking or have you taken any of these medications or injections?",
+          "question_hi": "क्या आप इनमें से कोई दवा या इंजेक्शन ले रहे हैं या लिया है?",
+          "type": "multi_choice",
+          "options": [
+            {"en": "Antibiotics", "hi": "एंटीबायोटिक्स"},
+            {"en": "Aspirin", "hi": "एस्पिरिन"},
+            {"en": "Analgesics (painkillers)", "hi": "दर्दनाशक दवाएं"},
+            {"en": "Antihypertensive (blood pressure medicine)", "hi": "उच्च रक्तचाप की दवा"},
+            {"en": "Alcohol (consumed in last 24 hours)", "hi": "शराब (पिछले 24 घंटों में)"},
+            {"en": "Antiplatelet drugs", "hi": "एंटीप्लेटलेट दवाएं"},
+            {"en": "Prostate medications", "hi": "प्रोस्टेट की दवाएं"},
+            {"en": "Hormones", "hi": "हार्मोन दवाएं"},
+            {"en": "Inhalers", "hi": "इन्हेलर"},
+            {"en": "Anti-thyroid drugs", "hi": "थायरॉइड की दवा"},
+            {"en": "Anticoagulants (blood thinners)", "hi": "खून पतला करने वाली दवाएं"},
+            {"en": "Antifungals", "hi": "एंटीफंगल दवाएं"},
+            {"en": "Antipyretics (fever medicines)", "hi": "बुखार की दवा"},
+            {"en": "COVID vaccination", "hi": "कोविड का टीका"},
+            {"en": "Other vaccination", "hi": "अन्य कोई टीका"},
+            {"en": "Acne / pimple treatments", "hi": "मुँहासे / दाने का इलाज"},
+            {"en": "Animal bite / rabies vaccine (in last 1 year)", "hi": "रेबीज का टीका (पिछले 1 वर्ष में)"}
+          ]
+        }
+      ]
+    },
+    {
+      "category": "High-Risk Exposure",
+      "category_hi": "उच्च जोखिम व्यवहार",
+      "questions": [
+        {
+          "q_no": "12",
+          "question_en": "Do you or your partner have any of the following conditions?",
+          "question_hi": "क्या आप या आपके साथी इनमें से किसी से भी संबंधित हैं?",
+          "type": "multi_choice",
+          "options": [
+            {"en": "Multiple sex partners", "hi": "एक से अधिक सेक्स पार्टनर"},
+            {"en": "Homosexual relation", "hi": "समलैंगिक संबंध"},
+            {"en": "Spouse having HIV or other STD", "hi": "पति या पत्नी को एचआईवी या यौन संचारित रोग"},
+            {"en": "IV drug abuse (injecting recreational drugs)", "hi": "नशीली दवाओं का इंजेक्शन लेना"},
+            {"en": "Sex workers or having sex with sex workers", "hi": "सेक्स वर्कर या सेक्स वर्कर के साथ संबंध"}
+          ]
+        }
+      ]
+    },
+    {
+      "category": "For Female Donors Only",
+      "category_hi": "केवल महिला रक्तदाताओं के लिए",
+      "questions": [
+        {
+          "q_no": "13(a)",
+          "question_en": "Are you pregnant?",
+          "question_hi": "क्या आप गर्भवती हैं?",
+          "type": "boolean"
+        },
+        {
+          "q_no": "13(b)",
+          "question_en": "Have you had an abortion in the past 3 months?",
+          "question_hi": "क्या पिछले 3 महीनों में आपका गर्भपात हुआ है?",
+          "type": "boolean"
+        },
+        {
+          "q_no": "13(c)",
+          "question_en": "Do you have a child aged less than one year?",
+          "question_hi": "क्या आपका 1 वर्ष से कम आयु का बच्चा है?",
+          "type": "boolean"
+        },
+        {
+          "q_no": "13(d)",
+          "question_en": "Are you having your periods today?",
+          "question_hi": "क्या आज आपको मासिक धर्म हो रहा है?",
+          "type": "boolean"
+        },
+        {
+          "q_no": "13(e)",
+          "question_en": "Do you have any history of abnormal bleeding?",
+          "question_hi": "क्या आपको कभी असामान्य रक्तस्राव की समस्या रही है?",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "category": "Communication & Declaration",
+      "category_hi": "सूचना प्राथमिकता एवं घोषणा",
+      "questions": [
+        {
+          "q_no": "14",
+          "question_en": "Would you like to be informed about any abnormal test result?",
+          "question_hi": "क्या आप किसी असामान्य जाँच परिणाम की सूचना प्राप्त करना चाहते हैं?",
+          "type": "boolean",
+          "preferred_mode": {
+            "question_en": "How would you prefer to receive the results?",
+            "question_hi": "आप यह सूचना किस माध्यम से प्राप्त करना चाहते हैं?",
+            "options": ["By Post (डाक द्वारा)", "By Email (ई-मेल द्वारा)", "By Telephone (फ़ोन द्वारा)"]
+          }
+        },
+        {
+          "q_no": "15",
+          "question_en": "Have you read and understood all questions, and answered them truthfully?",
+          "question_hi": "क्या आपने सभी प्रश्नों को समझकर उनका सही और सच उत्तर दिया है?",
+          "type": "boolean"
+        }
+      ]
+    }
+  ]
+}

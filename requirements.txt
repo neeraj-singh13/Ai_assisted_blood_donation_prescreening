@@ -1,0 +1,18 @@
+# Core pipeline
+faster-whisper
+edge-tts
+sounddevice
+scipy
+numpy
+opencv-python
+pygame-ce
+
+# SadTalker avatar video generation
+pillow
+torch
+facexlib
+face-alignment
+kornia
+imageio-ffmpeg
+safetensors
+yacs
